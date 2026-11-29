@@ -15,11 +15,11 @@
             "id": 301216792,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T18:17:00Z",
-            "open_issues": 151,
+            "last_commit": "2026-11-29T00:29:49Z",
+            "open_issues": 243,
             "owner": "is-a-dev",
             "repo": "register",
-            "stars": 11922,
+            "stars": 11932,
             "topics": [
               "cloudflare",
               "dev",
@@ -52,11 +52,11 @@
             "id": 1323967468,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T12:21:13Z",
+            "last_commit": "2026-11-28T08:27:09Z",
             "open_issues": 22,
             "owner": "free-domains",
             "repo": "is-a.bot",
-            "stars": 220,
+            "stars": 222,
             "topics": [
               "cloudflare",
               "dev",
@@ -91,7 +91,7 @@
             "language": "JavaScript",
             "license": null,
             "last_commit": "2026-11-27T06:37:49Z",
-            "open_issues": 5,
+            "open_issues": 6,
             "owner": "js-org",
             "repo": "js.org",
             "stars": 5908,
@@ -124,7 +124,7 @@
             "open_issues": 2,
             "owner": "open-domains",
             "repo": "register",
-            "stars": 2610,
+            "stars": 2611,
             "topics": [
               "cloudflare",
               "dns",
@@ -159,7 +159,7 @@
             "open_issues": 40,
             "owner": "DigitalPlatDev",
             "repo": "FreeDomain",
-            "stars": 209438,
+            "stars": 209505,
             "topics": [
               "digitalplat",
               "dns",
@@ -235,7 +235,7 @@
             "open_issues": 0,
             "owner": "is-cool-me",
             "repo": "register",
-            "stars": 895,
+            "stars": 903,
             "topics": [
               "cloudflare",
               "dns",
@@ -270,7 +270,7 @@
             "open_issues": 34,
             "owner": "is-a-good-dev",
             "repo": "register",
-            "stars": 647,
+            "stars": 648,
             "topics": [
               "developer-freebie",
               "domain",
@@ -296,8 +296,8 @@
             "id": 865088481,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-12T14:26:40Z",
-            "open_issues": 2,
+            "last_commit": "2026-11-28T17:58:47Z",
+            "open_issues": 1,
             "owner": "is-not-cool",
             "repo": "registration",
             "stars": 166,
@@ -423,11 +423,11 @@
             "id": 773409684,
             "language": "HTML",
             "license": "MIT",
-            "last_commit": "2026-11-25T15:13:41Z",
+            "last_commit": "2026-11-28T15:36:33Z",
             "open_issues": 9,
             "owner": "katorlys",
             "repo": "rweb.site",
-            "stars": 377,
+            "stars": 378,
             "topics": [
               "cname",
               "custom",
@@ -569,7 +569,7 @@
             "open_issues": 32,
             "owner": "zackify",
             "repo": "cli.rs",
-            "stars": 390,
+            "stars": 391,
             "topics": [
               "rust"
             ]
@@ -699,7 +699,7 @@
             "open_issues": 9,
             "owner": "stackryze",
             "repo": "FreeDomains",
-            "stars": 15204,
+            "stars": 15248,
             "topics": [
               "developer-tools",
               "dns",
@@ -728,7 +728,7 @@
             "open_issues": 2,
             "owner": "nerkoux",
             "repo": "vexr.dev",
-            "stars": 488,
+            "stars": 489,
             "topics": []
           },
           "first_seen": "2026-08-29T02:32:10.931Z"
@@ -749,7 +749,7 @@
             "open_issues": 2,
             "owner": "nerkoux",
             "repo": "vexr.dev",
-            "stars": 488,
+            "stars": 489,
             "topics": []
           },
           "first_seen": "2026-08-29T02:32:10.931Z"
@@ -791,7 +791,7 @@
             "open_issues": 17,
             "owner": "dnshe",
             "repo": "DNSHE-FreeDomains",
-            "stars": 23630,
+            "stars": 23691,
             "topics": []
           },
           "first_seen": "2026-08-29T02:32:10.931Z"
@@ -946,7 +946,7 @@
             "open_issues": 3,
             "owner": "intentfreedomain",
             "repo": "FreeDomain",
-            "stars": 2892,
+            "stars": 2902,
             "topics": [
               "dns",
               "dns-server",
@@ -982,7 +982,7 @@
             "open_issues": 3,
             "owner": "nevercode-in",
             "repo": "FreeDomains",
-            "stars": 1271,
+            "stars": 1272,
             "topics": []
           },
           "first_seen": "2026-08-29T02:32:10.931Z"
@@ -1102,10 +1102,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-19T23:31:37Z",
-            "open_issues": 1,
+            "open_issues": 0,
             "owner": "free-names",
             "repo": "is-a.stupid.cat",
-            "stars": 13,
+            "stars": 14,
             "topics": []
           },
           "first_seen": "2026-08-29T02:32:10.931Z"
@@ -1126,7 +1126,7 @@
             "open_issues": 0,
             "owner": "PublicFreeSuffix",
             "repo": "PublicFreeSuffix",
-            "stars": 337,
+            "stars": 340,
             "topics": [
               "ai-domains",
               "dns",
@@ -1191,7 +1191,7 @@
             "open_issues": 3,
             "owner": "intentfreedomain",
             "repo": "FreeDomain",
-            "stars": 2892,
+            "stars": 2902,
             "topics": [
               "dns",
               "dns-server",
@@ -1223,11 +1223,11 @@
             "id": 1470430665,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-26T15:41:30Z",
-            "open_issues": 36,
+            "last_commit": "2026-11-28T11:42:19Z",
+            "open_issues": 27,
             "owner": "KevinWhite-387",
             "repo": "freedns-my",
-            "stars": 4,
+            "stars": 5,
             "topics": []
           },
           "first_seen": "2026-11-25T03:13:28.121Z"
@@ -1278,11 +1278,11 @@
             "id": 1351886195,
             "language": "JavaScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-28T00:31:25Z",
-            "open_issues": 74,
+            "last_commit": "2026-11-28T23:43:23Z",
+            "open_issues": 77,
             "owner": "zordhalo",
             "repo": "runs-on.dev",
-            "stars": 563,
+            "stars": 564,
             "topics": [
               "cloudflare",
               "dev",
@@ -1316,7 +1316,7 @@
             "id": 1395882868,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-27T20:20:19Z",
+            "last_commit": "2026-11-28T22:50:46Z",
             "open_issues": 3,
             "owner": "jn-aman",
             "repo": "is-my.app",
@@ -1368,7 +1368,7 @@
             "open_issues": 0,
             "owner": "shanmukhasaireddy13",
             "repo": "Go-Live",
-            "stars": 113,
+            "stars": 114,
             "topics": [
               "anycast-dns",
               "cloudflare",
@@ -1495,7 +1495,7 @@
             "open_issues": 9,
             "owner": "stackryze",
             "repo": "FreeDomains",
-            "stars": 15204,
+            "stars": 15248,
             "topics": [
               "developer-tools",
               "dns",
@@ -1520,11 +1520,11 @@
             "id": 1460866499,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-24T15:03:32Z",
+            "last_commit": "2026-11-28T10:05:36Z",
             "open_issues": 0,
             "owner": "free-names",
             "repo": "meowed-at.me",
-            "stars": 0,
+            "stars": 2,
             "topics": []
           },
           "first_seen": "2026-11-19T01:33:17.464Z"
@@ -1566,7 +1566,7 @@
             "open_issues": 0,
             "owner": "free-names",
             "repo": "is-a-wiki",
-            "stars": 0,
+            "stars": 1,
             "topics": []
           },
           "first_seen": "2026-11-20T01:28:23.728Z"
@@ -1850,7 +1850,7 @@
             "language": "JavaScript",
             "license": "GPL-3.0",
             "last_commit": "2025-05-11T12:35:39Z",
-            "open_issues": 42,
+            "open_issues": 43,
             "owner": "possibly-is-gay",
             "repo": "possibly-is-gay",
             "stars": 84,
@@ -2238,7 +2238,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T02:18:36.170Z",
+    "last_updated": "2026-11-29T00:52:13.515Z",
     "original_repository_info": {
       "archived": false,
       "description": "A big list of free subdomains for personal websites, portfolios, open-source projects, and other online projects.",
